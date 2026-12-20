@@ -1,0 +1,161 @@
+[
+  {
+    "review_id": "fa180002-525f-44ad-b165-82c32275a5cf",
+    "overall_sentiment": "Neutral",
+    "overall_justification": "The review is entirely positive but lacks specific details or criticisms to classify as strongly positive. There is no explicit negative sentiment or recommendation against the product.",
+    "confidence": 0.9,
+    "aspects": [
+      {
+        "aspect_name": "User Interface",
+        "sentiment": "Positive",
+        "evidence": "Very good",
+        "confidence": 1
+      }
+    ],
+    "key_topics": [
+      "User Interface"
+    ],
+    "observations": [
+      {
+        "category": "praise",
+        "topic": "User Interface",
+        "evidence": "Very good"
+      }
+    ],
+    "critical_issue": null,
+    "review_text": "Very good",
+    "rating": 5,
+    "rating_sentiment": "Positive",
+    "rating_mismatch": true
+  },
+  {
+    "review_id": "dc9a6f4d-100a-4cae-bdc9-2aaecde1c57b",
+    "overall_sentiment": "Neutral",
+    "overall_justification": "The review is entirely positive but lacks specific details or criticisms to classify as Positive or Negative.",
+    "confidence": 1,
+    "aspects": [
+      {
+        "aspect_name": "User Interface",
+        "sentiment": "Positive",
+        "evidence": "whatssap is good",
+        "confidence": 1
+      }
+    ],
+    "key_topics": [
+      "whatssap"
+    ],
+    "observations": [
+      {
+        "category": "praise",
+        "topic": "whatssap is good",
+        "evidence": "whatssap is good"
+      }
+    ],
+    "critical_issue": null,
+    "review_text": "whatssap is good",
+    "rating": 5,
+    "rating_sentiment": "Positive",
+    "rating_mismatch": true
+  },
+  {
+    "review_id": "457cfc04-55b8-4aa8-bafc-1794e2e6d0db",
+    "overall_sentiment": "Negative",
+    "overall_justification": "The review highlights a critical issue with video downloads and visibility, indicating frustration and inconvenience.",
+    "confidence": 1,
+    "aspects": [
+      {
+        "aspect_name": "Performance",
+        "sentiment": "Negative",
+        "evidence": "every video gets downloaded twice, in different sizes",
+        "confidence": 1
+      },
+      {
+        "aspect_name": "User Interface",
+        "sentiment": "Negative",
+        "evidence": "if i disable media visibility, how will i see them in my gallery",
+        "confidence": 1
+      }
+    ],
+    "key_topics": [
+      "video download issue",
+      "media visibility"
+    ],
+    "observations": [
+      {
+        "category": "complaint",
+        "topic": "video download issue",
+        "evidence": "every video gets downloaded twice, in different sizes"
+      },
+      {
+        "category": "complaint",
+        "topic": "media visibility",
+        "evidence": "if i disable media visibility, how will i see them in my gallery"
+      }
+    ],
+    "critical_issue": "every video gets downloaded twice, in different sizes",
+    "review_text": "every video gets downloaded twice, in different sizes. if i disable media visibility, how will i see them in my gallery. this is strange",
+    "rating": 4,
+    "rating_sentiment": "Positive",
+    "rating_mismatch": true
+  },
+  {
+    "review_id": "71ade78e-acbd-4e0d-a415-2244cc8f5a4e",
+    "overall_sentiment": "Neutral",
+    "overall_justification": "The review is entirely positive but lacks specific details or criticisms to classify as strongly positive. The term 'perfect' is very positive but not overwhelmingly so.",
+    "confidence": 0.9,
+    "aspects": [
+      {
+        "aspect_name": "User Interface",
+        "sentiment": "Positive",
+        "evidence": "perfect",
+        "confidence": 1
+      }
+    ],
+    "key_topics": [
+      "User Interface"
+    ],
+    "observations": [
+      {
+        "category": "praise",
+        "topic": "User Interface",
+        "evidence": "perfect"
+      }
+    ],
+    "critical_issue": null,
+    "review_text": "perfect",
+    "rating": 4,
+    "rating_sentiment": "Positive",
+    "rating_mismatch": true
+  },
+  {
+    "review_id": "bebb1a38-951e-4a6b-b145-676096147465",
+    "overall_sentiment": "Positive",
+    "overall_justification": "The review highlights the app's functionality for talking and sending messages across countries, indicating satisfaction.",
+    "confidence": 1,
+    "aspects": [
+      {
+        "aspect_name": "Performance",
+        "sentiment": "Positive",
+        "evidence": "favorite App which is good for many people while talking, sending messages up countries.",
+        "confidence": 1
+      }
+    ],
+    "key_topics": [
+      "talking",
+      "sending messages",
+      "across countries"
+    ],
+    "observations": [
+      {
+        "category": "praise",
+        "topic": "functionality",
+        "evidence": "favorite App which is good for many people while talking, sending messages up countries."
+      }
+    ],
+    "critical_issue": null,
+    "review_text": "favorite App which is good for many people while talking, sending messages up countries.",
+    "rating": 5,
+    "rating_sentiment": "Positive",
+    "rating_mismatch": false
+  }
+]
